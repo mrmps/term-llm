@@ -160,9 +160,10 @@ cover their protocol-specific routes.
 
 ### Search and fetching
 
-All changed search roots are covered by `TestFactoryBaseURLRequests` with nested
-and trailing prefixes, Unicode and reserved query characters. Failure tests
-cover invalid roots and HTTP 429. Exa MCP retains existing tests.
+Existing search roots are covered by `TestFactoryBaseURLRequests` with nested
+and trailing prefixes, Unicode and reserved query characters. Context.dev root
+and Highlights mapping are covered by `TestContextNativeFactoryHighlights`.
+Failure tests cover invalid roots and HTTP 429. Exa MCP retains existing tests.
 
 | Integration | Root setting | Default root / appended operation |
 |---|---|---|
