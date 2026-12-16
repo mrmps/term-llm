@@ -169,6 +169,7 @@ cover invalid roots and HTTP 429. Exa MCP retains existing tests.
 | Exa REST | `search.exa.base_url` | `https://api.exa.ai` + `/search` |
 | Perplexity | `search.perplexity.base_url` | `https://api.perplexity.ai` + `/search` |
 | Parallel | `search.parallel.base_url` | `https://api.parallel.ai/v1` + `/search` |
+| Context.dev | `search.context.base_url` | `https://api.context.dev/v1` + `/web/search` |
 | Tavily | `search.tavily.base_url` | `https://api.tavily.com` + `/search` |
 | Brave | `search.brave.base_url` | `https://api.search.brave.com/res/v1` + `/web/search` |
 | Google Custom Search | `search.google.base_url` | `https://www.googleapis.com/customsearch/v1`; query parameters appended directly |
